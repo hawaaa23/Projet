@@ -21,3 +21,10 @@ Projet versionne avec Git --- Seance 1 TP.
     def multiply (a , b ) :
 2 """ Retourne le produit de a par b."""
 3   return a * b
+
+
+def divide (a , b ) :
+2 """ Retourne le quotient de a par b. Leve ValueError si b == 0."""
+3 if b == 0:
+4 raise ValueError ("La division par zero est interdite .")
+5   return a / b
