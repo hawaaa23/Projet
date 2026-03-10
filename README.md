@@ -28,3 +28,33 @@ def divide (a , b ) :
 3 if b == 0:
 4 raise ValueError ("La division par zero est interdite .")
 5   return a / b
+
+
+ """ Tests unitaires pour la calculatrice .""" 
+ import pytest 
+ import sys 
+
+ sys . path . insert (0 , ’.. ’) 
+ from calculatrice import add , subtract , multiply , divide 6 
+ 
+ def test_add () : 
+ assert add (2 , 3) == 5 
+ assert add ( -1 , 1) == 0 
+ assert add (0 , 0) == 0 
+  
+ def test_subtract () : 
+ assert subtract (5 , 3) == 2 
+  assert subtract (0 , 5) == -5 
+ 
+ def test_multiply () : 
+ assert multiply (3 , 4) == 12 
+ assert multiply ( -2 , 3) == -6 
+
+
+ def test_divide () : 
+ assert divide (10 , 2) == 5.0 
+ assert divide (7 , 2) == 3.5 
+ 
+ def test_divide_zero () : 
+ with pytest . raises ( ValueError ) : 
+ divide (5 , 0) 
