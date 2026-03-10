@@ -58,3 +58,34 @@ def divide (a , b ) :
  def test_divide_zero () : 
  with pytest . raises ( ValueError ) : 
  divide (5 , 0) 
+
+
+
+
+ ## Installation 
+ 
+ ‘‘‘ bash 
+ git clone https :// github . com / USER / calculatrice - git . git 
+ cd calculatrice - git 
+ pip install pytest 
+ ‘‘‘ 
+ 
+ ## Utilisation 
+ ‘‘‘ python 
+ from calculatrice import add , subtract , multiply , divide 13 
+ print ( add (3 , 4) ) # 7 
+ print ( divide (10 , 2) ) # 5.0 
+ ‘‘‘ 
+
+ ## Tests  
+ ‘‘‘ bash 
+ pytest tests / -v 
+ ‘‘‘ 
+
+## Structure du projet 
+
+ calculatrice - git / 
+ calculatrice . py # Fonctions principales 
+ tests / # Tests unitaires 
+ . gitignore # Fichiers exclus 
+
