@@ -89,3 +89,16 @@ def divide (a , b ) :
  tests / # Tests unitaires 
  . gitignore # Fichiers exclus 
 
+
+
+echo " venv / 
+__pycache__ / 
+*. pyc 
+. env 
+. pytest_cache / 
+. coverage 
+htmlcov / 
+dist / 
+*. egg - info / 
+. DS_Store " >> . gitignore 
+
